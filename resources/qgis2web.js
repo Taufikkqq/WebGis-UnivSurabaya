@@ -497,11 +497,11 @@ var bottomRightContainerDiv = document.getElementById('bottom-right-container')
 var Title = new ol.control.Control({
     element: (() => {
         var titleElement = document.createElement('div');
-        titleElement.className = 'bottom-left-title ol-control';
+        titleElement.className = 'top-left-title ol-control';
         titleElement.innerHTML = '<h2 class="project-title">PTN Di Surabaya</h2>';
         return titleElement;
     })(),
-    target: 'bottom-left-container'
+    target: 'top-left-container'
 });
 map.addControl(Title)
     

@@ -224,7 +224,7 @@ case 'UNESA Lidah Wetan':
     }),new ol.style.Style({
         image: new ol.style.Icon({
                   imgSize: [3000, 1688],
-                  scale: 0.025,
+                  scale: 0.025333333333333333,
                   anchor: [1500.0, 844.0],
                   anchorXUnits: "pixels",
                   anchorYUnits: "pixels",
