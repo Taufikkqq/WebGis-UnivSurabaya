@@ -6,8 +6,15 @@ function categories_PTNdiSurabaya_3(feature, value, size, resolution, labelText,
                 var valueStr = (value !== null && value !== undefined) ? value.toString() : 'default';
                 switch(valueStr) {case 'ITS Manyar':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 19.6 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -28,8 +35,15 @@ function categories_PTNdiSurabaya_3(feature, value, size, resolution, labelText,
                     break;
 case 'ITS Sukolilo':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 19.6 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_1.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -50,15 +64,22 @@ case 'ITS Sukolilo':
                     break;
 case 'UIN Sunan Ampel':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 22.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.07241379310344828,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_2.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
     }),new ol.style.Style({
         image: new ol.style.Icon({
                   imgSize: [1000, 1000],
-                  scale: 0.038,
+                  scale: 0.043,
                   anchor: [500.0, 500.0],
                   anchorXUnits: "pixels",
                   anchorYUnits: "pixels",
@@ -72,8 +93,15 @@ case 'UIN Sunan Ampel':
                     break;
 case 'UNAIR A':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 20.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_3.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -94,8 +122,15 @@ case 'UNAIR A':
                     break;
 case 'UNAIR B':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 20.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_4.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -116,8 +151,15 @@ case 'UNAIR B':
                     break;
 case 'UNAIR C':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 20.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_5.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
@@ -138,15 +180,22 @@ case 'UNAIR C':
                     break;
 case 'UNESA Ketintang':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 20.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_6.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
     }),new ol.style.Style({
         image: new ol.style.Icon({
                   imgSize: [3000, 1688],
-                  scale: 0.02266666666666667,
+                  scale: 0.025333333333333333,
                   anchor: [1500.0, 844.0],
                   anchorXUnits: "pixels",
                   anchorYUnits: "pixels",
@@ -160,15 +209,22 @@ case 'UNESA Ketintang':
                     break;
 case 'UNESA Lidah Wetan':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 20.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_7.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)
     }),new ol.style.Style({
         image: new ol.style.Icon({
                   imgSize: [3000, 1688],
-                  scale: 0.02266666666666667,
+                  scale: 0.025,
                   anchor: [1500.0, 844.0],
                   anchorXUnits: "pixels",
                   anchorYUnits: "pixels",
@@ -182,8 +238,15 @@ case 'UNESA Lidah Wetan':
                     break;
 case 'UPNV Jatim':
                     return [ new ol.style.Style({
-        image: new ol.style.Circle({radius: 22.0 + size,
-            displacement: [0, 0],  fill: new ol.style.Fill({color: 'rgba(255,255,255,1.0)'})}),
+        image: new ol.style.Icon({
+                  imgSize: [580, 580],
+                  scale: 0.0706896551724138,
+                  anchor: [290.0, 290.0],
+                  anchorXUnits: "pixels",
+                  anchorYUnits: "pixels",
+                  rotation: 0.0,
+                  src: "styles/background_circle_8.svg"
+            }),
         text: createTextStyle(feature, resolution, labelText, labelFont,
                               labelFill, placement, bufferColor,
                               bufferWidth)

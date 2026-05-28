@@ -31,10 +31,13 @@ var jsonSource_Aksesibilitas_2 = new ol.source.Vector({
 jsonSource_Aksesibilitas_2.addFeatures(features_Aksesibilitas_2);
 var lyr_Aksesibilitas_2 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_Aksesibilitas_2, 
+                source:jsonSource_Aksesibilitas_2,
+maxResolution:70.0111653806549,
+ minResolution:0.00028004466152261963,
+
                 style: style_Aksesibilitas_2,
                 popuplayertitle: 'Aksesibilitas',
-                interactive: true,
+                interactive: false,
     title: 'Aksesibilitas<br />\
     <img src="styles/legend/Aksesibilitas_2_0.png" /> 1,2km (15 menit)<br />\
     <img src="styles/legend/Aksesibilitas_2_1.png" /> 2,4km (30 menit)<br />' });
@@ -62,13 +65,13 @@ var lyr_PTNdiSurabaya_3 = new ol.layer.Vector({
     <img src="styles/legend/PTNdiSurabaya_3_7.png" /> UNESA Lidah Wetan<br />\
     <img src="styles/legend/PTNdiSurabaya_3_8.png" /> UPNV Jatim<br />' });
 
-lyr_GoogleSatellit_0.setVisible(false);lyr_PetaDasar_1.setVisible(true);lyr_Aksesibilitas_2.setVisible(true);lyr_PTNdiSurabaya_3.setVisible(true);
+lyr_GoogleSatellit_0.setVisible(false);lyr_PetaDasar_1.setVisible(true);lyr_Aksesibilitas_2.setVisible(false);lyr_PTNdiSurabaya_3.setVisible(true);
 var layersList = [lyr_GoogleSatellit_0,lyr_PetaDasar_1,lyr_Aksesibilitas_2,lyr_PTNdiSurabaya_3];
 lyr_Aksesibilitas_2.set('fieldAliases', {'fid': 'fid', 'Access': 'Access', });
 lyr_PTNdiSurabaya_3.set('fieldAliases', {'fid': 'fid', 'Nama': 'Nama', 'Kampus': 'Kampus', 'Ranking QS WUR': 'Ranking QS WUR', 'Tahun Berdiri': 'Tahun Berdiri', 'Fakultas': 'Fakultas', 'Foto': 'Foto', });
-lyr_Aksesibilitas_2.set('fieldImages', {'fid': '', 'Access': '', });
+lyr_Aksesibilitas_2.set('fieldImages', {'fid': 'TextEdit', 'Access': 'TextEdit', });
 lyr_PTNdiSurabaya_3.set('fieldImages', {'fid': 'TextEdit', 'Nama': 'TextEdit', 'Kampus': 'TextEdit', 'Ranking QS WUR': 'TextEdit', 'Tahun Berdiri': 'TextEdit', 'Fakultas': 'TextEdit', 'Foto': 'ExternalResource', });
-lyr_Aksesibilitas_2.set('fieldLabels', {'fid': 'hidden field', 'Access': 'header label - always visible', });
+lyr_Aksesibilitas_2.set('fieldLabels', {'fid': 'hidden field', 'Access': 'hidden field', });
 lyr_PTNdiSurabaya_3.set('fieldLabels', {'fid': 'hidden field', 'Nama': 'inline label - always visible', 'Kampus': 'inline label - always visible', 'Ranking QS WUR': 'inline label - always visible', 'Tahun Berdiri': 'inline label - always visible', 'Fakultas': 'header label - always visible', 'Foto': 'no label', });
 lyr_PTNdiSurabaya_3.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
